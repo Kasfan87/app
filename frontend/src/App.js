@@ -501,7 +501,7 @@ function Dashboard() {
               </CardContent>
             </Card>
           </TabsContent>
-        </tabs>
+        </Tabs>
       </main>
     </div>
   );
